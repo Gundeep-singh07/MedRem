@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#667eea</color>
+    <color name="primary_dark">#5568d3</color>
+    <color name="primary_light">#8094f0</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#764ba2</color>
+    <color name="secondary_dark">#5d3a82</color>
+    <color name="secondary_light">#9168bc</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#f093fb</color>
+
+    <!-- Background Colors -->
+    <color name="background_color">#F5F7FA</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Other Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#E53935</color>
+    <color name="success">#43A047</color>
+</resources>

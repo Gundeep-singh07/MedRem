@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedRem</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="my_medicines">My Medicines</string>
+    <string name="my_reminders">My Reminders</string>
+    <string name="my_profile">My Profile</string>
+    <string name="settings">Settings</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="frequency">Frequency</string>
+    <string name="time">Time</string>
+    <string name="date">Date</string>
+    <string name="cancel">Cancel</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="logout">Logout</string>
+    <string name="about">About</string>
+    <string name="total_medicines">Total Medicines</string>
+    <string name="total_reminders">Total Reminders</string>
+    <string name="statistics">Statistics</string>
+    <string name="general">General</string>
+    <string name="account">Account</string>
+    <string name="never_miss_medicine">Never Miss Your Medicine</string>
+</resources>
